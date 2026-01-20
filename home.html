@@ -1,0 +1,38 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÖVN3 - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container" id="nav">
+            <a href="home.html" class="original-container-button">Home</a>
+            <a href="about.html" class="original-container-button">About</a>
+            <a href="contact.html" class="original-container-button">Contact</a>
+            <a href="settings.html" class="original-container-button">Settings</a>
+    </div>
+    <h1>Hello, <span id="ip"></span>!</h1>
+    <section class="original-button-container">
+        <div class="original-button">Home</div>
+        <div class="original-button">Friends</div>
+        <div class="original-button">Settings</div>
+        <div class="original-button">User</div>
+        <div class="original-button">Internet</div>
+        <div class="original-button">Store</div>
+    </section>
+</body>
+
+</html>
+
+<script src="contact.js"></script>
+<script src="ChangeColor.js"></script>
+<script>
+    fetch("https://api.ipify.org?format=json")
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById("ip").textContent = data.ip;
+        });
+</script>

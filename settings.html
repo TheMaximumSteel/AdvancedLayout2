@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÖVN3 - Settings</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container" id="nav">
+        <a href="home.html" class="original-container-button">Home</a>
+        <a href="about.html" class="original-container-button">About</a>
+        <a href="contact.html" class="original-container-button">Contact</a>
+        <a href="settings.html" class="original-container-button">Settings</a>
+    </div>
+    <h1>Settings</h1>
+    <article>
+        <p>Theme</p>
+        <div class="form-container">
+            <input type="radio" class="original-radio-button" id="red" name="color" value="Red">
+            <label for="red">Red</label><br>
+
+            <input type="radio" class="original-radio-button" id="blue" name="color" value="Blue">
+            <label for="blue">Blue</label><br>
+
+            <input type="radio" class="original-radio-button" id="green" name="color" value="Green">
+            <label for="green">Green</label><br>
+
+            <button type="submit" id="applychanges">Apply Changes</button>
+            <p>Pick a theme to change colors, change fonts or etc.</p>
+        </div>
+    </article>
+    <article>
+        <p>Dark Mode</p>
+        <div class="form-container">
+            <input type="radio" class="original-radio-button" id="light" name="color" value="Light">
+            <label for="light">Light</label><br>
+
+            <input type="radio" class="original-radio-button" id="lightdark" name="color" value="LightDark">
+            <label for="lightdark">LightDark</label><br>
+
+            <input type="radio" class="original-radio-button" id="dark" name="color" value="Dark">
+            <label for="dark">Dark</label><br>
+
+            <button type="submit" id="applychanges2">Apply Changes</button>
+            <p>Pick a background to adjust. (Dark mode saves device more energy!)</p>
+        </div>
+    </article>
+
+    <script src="theme.js"></script>
+    <script src="lightdarkchange.js"></script>
+</body>
+
+</html>
